@@ -9,7 +9,7 @@
    - Tutti i percorsi sono RELATIVI: funziona in qualunque cartella del repo.
 */
 
-const CACHE_VERSION = 'vbscout-v40';     // <-- incrementa (v38, v39...) ad ogni aggiornamento
+const CACHE_VERSION = 'vbscout-v41';     // <-- incrementa (v38, v39...) ad ogni aggiornamento
 const APP_SHELL = [
   './',
   './index.html',
