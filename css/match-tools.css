@@ -1,0 +1,20 @@
+/* VBScout · time-out, serie di punti, note */
+.to-btn{display:block;width:100%;margin-top:6px;min-height:40px;border-radius:9px;border:1px solid var(--line2);background:var(--bg2);color:var(--txt);font-weight:800;font-size:13px}
+.to-btn.full{opacity:.55}
+.to-btn.pulse{border-color:var(--acc);color:var(--acc);animation:topulse 1s ease-in-out infinite}
+@keyframes topulse{50%{box-shadow:0 0 0 4px rgba(255,106,43,.35)}}
+
+.serie{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px;padding:6px 10px;border-radius:10px;background:var(--card2);border:1px solid var(--line2);font-size:12px;color:var(--mut)}
+.serie.warn{border-color:var(--bad);background:rgba(255,77,94,.10)}
+.serie .sdots{display:flex;gap:5px}
+.serie .sdots i{display:block;width:14px;height:14px;border-radius:50%;border:1px solid var(--line2)}
+.serie .sdots i.d-us{background:var(--acc2);border-color:var(--acc2)}
+.serie .sdots i.d-opp{background:var(--blue);border-color:var(--blue)}
+.serie .stxt{margin-left:auto;text-align:right;line-height:1.3}
+.serie b{color:var(--txt)}
+
+#toTimer{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 72px);z-index:76;display:flex;align-items:center;gap:12px;
+  padding:8px 8px 8px 18px;border-radius:14px;background:var(--card);border:2px solid var(--acc);box-shadow:0 10px 30px var(--shadow);
+  font-family:'Saira Condensed';font-size:26px;font-weight:800;white-space:nowrap}
+
+textarea.inp{resize:vertical;min-height:84px;line-height:1.4}

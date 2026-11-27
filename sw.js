@@ -23,6 +23,7 @@ const APP_SHELL = [
   './css/extras.css',
   './css/scout-clean.css',
   './css/welcome.css',
+  './css/match-tools.css',
   './js/01-i18n.js',
   './js/02-model.js',
   './js/03-db.js',
@@ -44,6 +45,7 @@ const APP_SHELL = [
   './js/19-extras.js',
   './js/20-scout-clean.js',
   './js/21-welcome-drawer.js',
+  './js/22-match-tools.js',
   './vendor/jspdf.umd.min.js',      // report PDF anche offline
   './vendor/html2canvas.min.js',
   // font locali (prima arrivavano da Google Fonts: offline non erano garantiti)
