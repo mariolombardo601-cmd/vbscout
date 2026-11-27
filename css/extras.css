@@ -1,0 +1,22 @@
+/* VBScout · extras: tocco più comodo + grafici */
+button,.chip,.pcell,.out,.seg button,.vlink{touch-action:manipulation}
+.chip{min-height:40px}
+.chip.sm{min-height:42px;padding:8px 13px;font-size:13px;display:inline-flex;align-items:center;gap:4px}
+.sb-top{gap:8px}
+.sb-pm button{min-height:44px;font-size:24px}
+.btn.sm{min-height:44px}
+.pcell{min-height:66px}
+.out{min-height:58px}
+.vlink{min-height:36px;padding:6px 10px;font-size:12px}
+.lucell select{min-height:44px;font-size:14px}
+.libbar{gap:8px}
+#undoCfgBtn{border-color:var(--acc);color:var(--acc);font-weight:800}
+
+/* grafici */
+.chartcard{padding:12px}
+.chartcard h3{margin:0 0 8px;font-size:17px}
+.chartcard svg{display:block;max-width:520px;margin:0 auto}
+.chartleg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mut);margin-top:6px;justify-content:center}
+.chartleg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.chartnote{font-size:11px;color:var(--mut2);margin-top:6px;text-align:center}
+#oppZoneCard{border-color:var(--teal)}

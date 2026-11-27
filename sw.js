@@ -9,7 +9,7 @@
    - Tutti i percorsi sono RELATIVI: funziona in qualunque cartella del repo.
 */
 
-const CACHE_VERSION = 'vbscout-v37';     // <-- incrementa (v38, v39...) ad ogni aggiornamento
+const CACHE_VERSION = 'vbscout-v40';     // <-- incrementa (v38, v39...) ad ogni aggiornamento
 const APP_SHELL = [
   './',
   './index.html',
@@ -20,6 +20,9 @@ const APP_SHELL = [
   './icon-maskable-512.png',
   // codice dell'app (diviso in file)
   './css/style.css',
+  './css/extras.css',
+  './css/scout-clean.css',
+  './css/welcome.css',
   './js/01-i18n.js',
   './js/02-model.js',
   './js/03-db.js',
@@ -38,6 +41,9 @@ const APP_SHELL = [
   './js/16-map.js',
   './js/17-export.js',
   './js/18-app.js',
+  './js/19-extras.js',
+  './js/20-scout-clean.js',
+  './js/21-welcome-drawer.js',
   './vendor/jspdf.umd.min.js',      // report PDF anche offline
   './vendor/html2canvas.min.js',
   // font locali (prima arrivavano da Google Fonts: offline non erano garantiti)
